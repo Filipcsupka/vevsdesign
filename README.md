@@ -238,5 +238,5 @@ Ak localhost nefunguje:
 - Lokalita: `Košice a okolie`
 - Kontakt: `Veronika Csupková`
 - Email: `vevsdesignn@gmail.com`
-- Telefón: `0915 309 721`
+- Telefón: `+421 905 220 576`
 - Instagram: `@Vevsdesign`

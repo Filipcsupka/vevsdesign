@@ -12,8 +12,8 @@ export const WEB_PROVIDER_NAME = "DevOps s. r. o.";
 export const WEB_PROVIDER_ICO = "54515866";
 
 export const CONTACT_EMAIL = "vevsdesignn@gmail.com";
-export const CONTACT_PHONE_DISPLAY = "0915 309 721";
-export const CONTACT_PHONE_HREF = "+421915309721";
+export const CONTACT_PHONE_DISPLAY = "+421 905 220 576";
+export const CONTACT_PHONE_HREF = "+421905220576";
 export const CONTACT_INSTAGRAM_HANDLE = "@Vevsdesign";
 export const CONTACT_INSTAGRAM_URL = "https://instagram.com/vevsdesign";
 export const CONTACT_AREA = "Košice a okolie";

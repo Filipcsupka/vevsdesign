@@ -72,7 +72,7 @@ Ak sa robi vizualna uprava, preferuj menit existujuce komponenty a `src/app/glob
 - Studio: Vevsdesign
 - Mesto: Kosice a okolie
 - Email: `vevsdesignn@gmail.com`
-- Telefon: `0915 309 721`
+- Telefon: `+421 905 220 576`
 - Instagram: `@Vevsdesign`
 - Web obsahuje baliky, doplnkove sluzby, galeriu a kontakt.
 - Ceny svadobnych balikov su: Balik S `450 €`, Balik M `600 €`, Balik L `750 €`.

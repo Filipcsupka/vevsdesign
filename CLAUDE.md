@@ -70,7 +70,7 @@ Ak sa robi vizualna uprava, preferuj menit existujuce komponenty a `src/app/glob
 - Studio: Vevsdesign
 - Mesto: Kosice a okolie
 - Email: `vevsdesignn@gmail.com`
-- Telefon: `0915 309 721`
+- Telefon: `+421 905 220 576`
 - Instagram: `@Vevsdesign`
 - Majitel znacky a biznisu: VevsHouse s. r. o. (ICO 57944644, DIC 2123425062), udaje v `src/data/businessInfo.ts`.
 - DevOps s. r. o. je len technicky prevadzkovatel webu (tvorba, sprava, hosting); na webe len malym pismom.
