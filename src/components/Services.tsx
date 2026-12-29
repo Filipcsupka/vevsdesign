@@ -232,8 +232,9 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     description: "Papierové, plastové alebo na kameni.",
     modalDescription: "",
     modalDetails: [
-      "Kartičkové: 0,25 €/ks.",
-      "Zohýbané na polovicu: 0,35 €/ks.",
+      "Papierové so stojanmi: 15 €",
+      "Plastové so stojanmi: 20 €",
+      "Na kameni: 30 €",
     ],
     modalAbout: "",
     category: "Doplnky na mieru",
