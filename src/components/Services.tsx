@@ -105,8 +105,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
       unitPrice: 25,
       priceKind: "fixed",
       hideQuantityField: true,
-      description: "Zasadací poriadok v ráme s Vašimi menami a farebnosťou dňa.",
-      modalDescription: "",
+      description: "Je umiestnený v ráme obrazu.",
+      modalDescription: "Uvítací obraz alebo zasadací poriadok v ráme na výber biely, čierny, zlatý, strieborný rám. Rozmer 50x70cm.",
       modalDetails: [
         "Na drevenom stojane: 25 €",
         "Na bielom vysokom stojane: 25 €",
