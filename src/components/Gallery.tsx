@@ -213,7 +213,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         priceKind: "fixed",
         hideQuantityField: true,
         hideImage: true,
-        description: "Fotostena na eventy.",
+        description: "Fotostena na oslavy a firemné akcie.",
+        lead: "Fotostenu pripravíme podľa témy a farieb vášho eventu, môže vyzerať akokoľvek.",
       },
       {
         id: "srdcovy-stojan",
