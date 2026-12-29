@@ -281,7 +281,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 4,
         priceKind: "fixed",
         hideImage: true,
-        description: "Dekoračná váza.",
+        description: "Elegantná váza na kvety.",
+        lead: "Váza vhodná na ikebany a kvetinovú výzdobu stolov. Farby aj podľa želania alebo hlavné: zlatá, čierna, strieborná, biela.",
       },
       {
         id: "dekoracna-vaza-so-strapcami",
