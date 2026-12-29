@@ -166,12 +166,6 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
     "prstenec-diamond",
   ),
   spaceCategory,
-  fromServices(
-    "inventar-darceky-pre-hosti",
-    "Darčeky pre hostí",
-    "Mini medík domáci a mini fľaštičky.",
-    ["domaci-med", "flasticky"],
-  ),
   otherCategory,
 ];
 
