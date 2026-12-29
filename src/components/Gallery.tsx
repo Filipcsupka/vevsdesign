@@ -273,7 +273,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         priceKind: "fixed",
         description: "Jemne odrážajú svetlo sviečok a dodajú stolom mäkký romantický lesk. Slúžia pre plávajúce sviečky, ktoré sú započítané v cene.",
         lead: "Jemne odrážajú svetlo sviečok a dodajú stolom mäkký romantický lesk. Slúžia pre plávajúce sviečky, ktoré sú započítané v cene.",
-        details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska pri objednávke nad 100€ (+ príplatok PHM).",
       },
       {
         id: "dekoracna-vaza",
