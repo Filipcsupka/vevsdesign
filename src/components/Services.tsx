@@ -183,7 +183,10 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     price: "Od 0,60 €",
     unitPrice: 0.6,
     priceKind: "from",
-    description: "Menu.",
+    description: "Jedálny lístok na svadobný stôl.",
+    modalDescription: "Menu pripravíme v štýle vašej svadby a vo vašich farbách.",
+    modalDetails: [],
+    modalAbout: "",
     category: "Doplnky na mieru",
   },
   {
