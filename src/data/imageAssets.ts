@@ -83,8 +83,6 @@ const SERVICE_IMAGE_COUNTS: Record<string, number> = {
   "doplnky-pre-hosti:prstenec-diamond": 1,
   "doplnky-pre-hosti:cigar-bar": 3,
   "doplnky-pre-hosti:okuliare": 1,
-  "doplnky-pre-hosti:omalovanky": 2,
-  "doplnky-pre-hosti:vejare": 1,
   "doplnky-pre-hosti:flasticky": 1,
   "doplnky-pre-hosti:domaci-med": 1,
 };

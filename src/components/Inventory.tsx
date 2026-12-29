@@ -138,8 +138,8 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
   fromServices(
     "inventar-vyzdoba-priestoru",
     "Výzdoba priestoru",
-    "Strom na plátne, náramky, vejáre, okuliare, omaľovánky a cigar bar.",
-    ["strom-na-platne", "naramky", "vejare", "okuliare", "omalovanky", "cigar-bar"],
+    "Strom odtlačkov, náramky, okuliare a cigar bar.",
+    ["strom-na-platne", "naramky", "okuliare", "cigar-bar"],
     ["doplnky-pre-hosti"],
   ),
   fromServices(
