@@ -67,10 +67,10 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
       unitPrice: 35,
       priceKind: "fixed",
       hideQuantityField: true,
-      description: "Uvítacia tabuľa vytvorí krásny prvý dojem a hneď pri príchode naladí hostí na atmosféru svadby.",
-      modalDescription: "Uvítacia tabuľa vytvorí krásny prvý dojem a hneď pri príchode privíta hostí. Vytvára sa v štýle vašej svadby a vašich farieb. Takisto platí pre zasadací poriadok, vieme ho vyrobiť podľa Vašich predstáv. Cena zahŕňa aj prenajatý stojan, ktorý vieme vyzdobiť za malý príplatok behúňom, tylom, kvetmi.",
+      description: "Tvrdá doska s dizajnom.",
+      modalDescription: "Tabuľu pripravíme v štýle vašej svadby a vo vašich farbách. Cena zahŕňa aj prenajatý stojan, ktorý vieme vyzdobiť za príplatok behúňom, kvetmi, lampášmi alebo sviečkami.",
       modalDetails: [],
-      modalAbout: "Finálny dizajn Vám pošleme do 3 dní. Doba doručenia je 5 až 15 pracovných dní.",
+      modalAbout: "",
       category: "Doplnky na mieru",
     },
     {
