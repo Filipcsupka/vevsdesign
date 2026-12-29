@@ -315,8 +315,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       {
         id: "stvorstlpova-vaza",
         title: "Štvorstĺpová váza",
-        price: "15 €",
-        unitPrice: 15,
+        price: "17 €",
+        unitPrice: 17,
         priceKind: "fixed",
         description: "Štvorstĺpová váza na svadobnú výzdobu. Vhodná na uloženie ikebany.",
       },
