@@ -223,9 +223,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 50,
         priceKind: "fixed",
         hideQuantityField: true,
-        description: "Čistý zlatý stojan, ktorý krásne vynikne na obrade alebo za hlavným stolom.",
-        lead: "Cena je za čistý zlatý stojan, ktorý krásne vynikne na obrade alebo za hlavným stolom. Taktiež sa môže použiť ako fotostena. Možnosť pokrytia hebkými štólami pre luxusný efekt +20 € a pridania kvetov na rám podľa množstva kvetov od 10 €.",
-        details: "Možnosť osobného odberu, zaslania iba čistého stojanu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska pri objednávke nad 100 € (+ príplatok PHM).",
+        description: "Zlatý stojan v tvare srdca.",
+        lead: "Zlatý stojan, ktorý krásne vynikne na obrade alebo za hlavným stolom. Taktiež sa môže použiť ako fotostena. Cena obsahuje samotný stojan a 1 behúň Vašej farby. Možnosť pridania kvetov na rám podľa množstva kvetov od 10 € alebo iných dekorácii.",
       },
       {
         id: "stojace-tyce-s-balonmi",
