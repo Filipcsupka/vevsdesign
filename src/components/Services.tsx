@@ -273,10 +273,13 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   {
     id: "dekorativne-obalky",
     name: "Dekoratívne obálky",
-    price: "0,70 €",
-    unitPrice: 0.7,
+    price: "0,80 €",
+    unitPrice: 0.8,
     priceKind: "fixed",
-    description: "Dekoratívne obálky.",
+    description: "Moderne zdobené obálky s elegantnými detailmi.",
+    modalDescription: "Dekoratívne obálky s moderným zdobením dodajú pozvánkam slávnostný vzhľad. Jemné detaily vytvoria pekný prvý dojem ešte pred otvorením.",
+    modalDetails: [],
+    modalAbout: "",
     category: "Doplnky na mieru",
   },
   {
