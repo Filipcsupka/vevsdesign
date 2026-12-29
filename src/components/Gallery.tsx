@@ -287,8 +287,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       {
         id: "vysoke-vazy",
         title: "Vysoká váza zo skla",
-        price: "2,50 €",
-        unitPrice: 2.5,
+        price: "3 €",
+        unitPrice: 3,
         priceKind: "fixed",
         description: "Krásne otvoria priestor na vyššie aranžmány a pôsobia vzdušne aj noblesne.",
         lead: "Krásne otvoria priestor na vyššie aranžmány a pôsobia vzdušne aj noblesne.",
