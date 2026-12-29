@@ -200,9 +200,9 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       },
       {
         id: "stojace-tyce-s-balonmi",
-        title: "Stojace tyče s balónmi",
-        price: "25 €",
-        unitPrice: 25,
+        title: "Uvítacie tyče s balónmi",
+        price: "50 €",
+        unitPrice: 50,
         priceKind: "fixed",
         description: "V cene sú zahrnuté aj balóny.",
         lead: "V cene sú zahrnuté aj balóny. Vhodné pre vstup do sály.",
