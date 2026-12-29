@@ -268,7 +268,7 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   },
   {
     id: "uvitacia-latka-s-fotkami",
-    name: "Uvítacia látka s fotkami",
+    name: "Uvítací banner s fotkami",
     price: "55 €",
     unitPrice: 55,
     priceKind: "fixed",
