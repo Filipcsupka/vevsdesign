@@ -128,6 +128,15 @@ const otherCategory = fromRental("prenajom-ostatne");
 const otherBlock = otherCategory.blocks[0];
 const spaceRentalIds = new Set(["lampase", "capovacie-stanice", "detsky-kutik"]);
 if (otherBlock.type === "rental") {
+  welcomeCategory.blocks.push({
+    type: "rental",
+    category: {
+      ...otherBlock.category,
+      title: welcomeCategory.title,
+      text: "",
+      offers: otherBlock.category.offers.filter((offer) => offer.id === "champagne-tower"),
+    },
+  });
   spaceCategory.blocks.push({
     type: "rental",
     category: {
@@ -137,13 +146,15 @@ if (otherBlock.type === "rental") {
       offers: otherBlock.category.offers.filter((offer) => spaceRentalIds.has(offer.id)),
     },
   });
+  const remainingOtherRentals = {
+    ...otherBlock.category,
+    offers: otherBlock.category.offers.filter((offer) => !spaceRentalIds.has(offer.id) && offer.id !== "champagne-tower"),
+  };
   otherCategory.blocks = [{
     type: "rental",
-    category: {
-      ...otherBlock.category,
-      offers: otherBlock.category.offers.filter((offer) => !spaceRentalIds.has(offer.id)),
-    },
+    category: remainingOtherRentals,
   }];
+  otherCategory.coverSrc = rentalCategoryCover(remainingOtherRentals).src;
 }
 
 const INVENTORY_CATEGORIES: InventoryCategory[] = [
