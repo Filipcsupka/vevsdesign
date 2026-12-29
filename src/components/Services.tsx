@@ -229,7 +229,13 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     price: "Od 10 €",
     unitPrice: 10,
     priceKind: "from",
-    description: "Čísla stolov.",
+    description: "Papierové, plastové alebo na kameni.",
+    modalDescription: "",
+    modalDetails: [
+      "Kartičkové: 0,25 €/ks.",
+      "Zohýbané na polovicu: 0,35 €/ks.",
+    ],
+    modalAbout: "",
     category: "Doplnky na mieru",
   },
   {
