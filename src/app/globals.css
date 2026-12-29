@@ -2115,6 +2115,18 @@ body:has(.cookie-banner) .selection-bar{bottom:calc(var(--cookie-banner-h,9rem) 
 /* === inventory page: lower blocks === */
 .inv-cat-cover,.inv-cat-panel{scroll-margin-top:5.5rem}
 .inv-cat-block+.inv-cat-block{margin-top:2rem}
+#inventar-vyzdoba-priestoru-panel:not([hidden]){
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.45rem;align-items:stretch;
+}
+#inventar-vyzdoba-priestoru-panel .inv-cat-block,
+#inventar-vyzdoba-priestoru-panel .showcase-grid{display:contents}
+#inventar-vyzdoba-priestoru-panel .inv-cat-block+.inv-cat-block .showcase-tile-featured{grid-column:span 1}
+@media(max-width:900px){
+  #inventar-vyzdoba-priestoru-panel:not([hidden]){grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  #inventar-vyzdoba-priestoru-panel:not([hidden]){grid-template-columns:1fr}
+}
 .inventar-packages .home-inventory-inner{
   max-width:1180px;padding:3rem 2rem;border:none;border-radius:6px;
   background:rgba(var(--bg-beige-soft-rgb),0.7);box-shadow:var(--shadow);
