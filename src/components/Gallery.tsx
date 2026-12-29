@@ -262,7 +262,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 2,
         priceKind: "fixed",
         hideImage: true,
-        description: "Presklenný svietnik.",
+        description: "Minimalistický zo skla.",
+        lead: "Neobsahuje sviečku, cena za sviečku 0,70 €/ks.",
       },
       {
         id: "champagne-svietniky",
