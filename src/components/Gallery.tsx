@@ -232,7 +232,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 50,
         priceKind: "fixed",
         description: "V cene sú zahrnuté aj balóny.",
-        lead: "V cene sú zahrnuté aj balóny. Vhodné pre vstup do sály.",
+        lead: "V cene sú zahrnuté aj balóny. Vhodné pre vstup do sály. Cena je za 2 ks vedľa seba.",
         details: "Možnosť osobného odberu, zaslania alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska pri objednávke nad 100 € (+ príplatok PHM).",
       },
     ],
