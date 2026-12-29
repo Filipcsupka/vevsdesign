@@ -69,9 +69,9 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     },
     {
       id: "zrkadlo-s-menami-a-textom",
-      name: "Stojace zrkadlo s textom",
-      price: "30 €",
-      unitPrice: 30,
+      name: "Zrkadlo s Vašimi textami",
+      price: "35 €",
+      unitPrice: 35,
       priceKind: "fixed",
       hideQuantityField: true,
       description: "V cene sú zahrnuté aj Vaše personalizované údaje.",
@@ -504,7 +504,7 @@ export default function ServiceItems({ items, eyebrow, afterSelect = "contact" }
                 ? [
                     serviceImage(service.category, "uvitacia-latka", "Uvítací banner"),
                     serviceImage(service.category, "zasadaci-poriadok-visiaci", "Zasadací poriadok visiaci"),
-                    serviceImage(service.category, "zrkadlo-s-menami-a-textom", "Stojace zrkadlo s textom"),
+                    serviceImage(service.category, "zrkadlo-s-menami-a-textom", "Zrkadlo s Vašimi textami"),
                   ]
                 : undefined
             }
