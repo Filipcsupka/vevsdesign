@@ -195,8 +195,10 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     price: "0,90 €/ks",
     unitPrice: 0.9,
     priceKind: "fixed",
-    description: "Menu s menovkou spojí jedálny lístok a meno hosťa do jedného zladeného doplnku na stôl.",
-    modalDescription: "Menu s menovkou pripravíme vo farbách a štýle vašej udalosti. Cena je za 1 ks.",
+    description: "Jedálny lístok alebo uvítacia karta s menom hosťa.",
+    modalDescription: "Menu s menovkou pripravíme v štýle vašej svadby a vo vašich farbách.",
+    modalDetails: [],
+    modalAbout: "",
     category: "Doplnky na mieru",
   },
   {
