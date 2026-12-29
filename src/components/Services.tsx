@@ -111,8 +111,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     {
       id: "zasadaci-poriadok-visiaci",
       name: "Zasadací poriadok visiaci",
-      price: "35 €",
-      unitPrice: 35,
+      price: "45 €",
+      unitPrice: 45,
       priceKind: "fixed",
       hideQuantityField: true,
       description: "Zasadací poriadok zavesený na bielom ráme s jemnou látkou.",
@@ -258,8 +258,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   {
     id: "zasadaci-poriadok-luxury",
     name: "Zasadací poriadok luxury",
-    price: "50 €",
-    unitPrice: 50,
+    price: "55 €",
+    unitPrice: 55,
     priceKind: "fixed",
     hideQuantityField: true,
     description: "Prvok, ktorý nie je všade a pôsobí elegantne a výnimočne.",
