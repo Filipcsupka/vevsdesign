@@ -76,26 +76,49 @@ function fromServices(
 }
 
 // One ordered list for /inventar/: rental categories and add-on services side by side.
-const INVENTORY_CATEGORIES: InventoryCategory[] = [
-  fromServices(
-    "inventar-uvitacie-prvky",
-    "Uvítacie prvky",
-    "Uvítacia tabuľa, uvítací banner, zrkadlá a rôzne druhy zasadacieho poriadku.",
-    [
-      "zasadaci-poriadok-v-obraze",
-      "uvitacia-tabula",
-      "uvitacia-latka",
-      "uvitacia-latka-s-fotkami",
-      "zrkadlo-s-menami-a-textom",
-      "zasadaci-poriadok-visiaci",
-      "zasadaci-poriadok-luxury",
-      "champagne-stena",
-      "vyzdoba-vchodu",
-    ],
-    ["doplnky-na-mieru"],
+const welcomeCategory = fromServices(
+  "inventar-uvitacie-prvky",
+  "Uvítacie prvky",
+  "Uvítacia tabuľa, uvítací banner, zrkadlá a rôzne druhy zasadacieho poriadku.",
+  [
+    "zasadaci-poriadok-v-obraze",
+    "uvitacia-tabula",
     "uvitacia-latka",
-  ),
-  fromRental("prenajom-stojany-zrkadla"),
+    "uvitacia-latka-s-fotkami",
+    "zrkadlo-s-menami-a-textom",
+    "zasadaci-poriadok-visiaci",
+    "zasadaci-poriadok-luxury",
+    "champagne-stena",
+    "vyzdoba-vchodu",
+  ],
+  ["doplnky-na-mieru"],
+  "uvitacia-latka",
+);
+
+const standsCategory = fromRental("prenajom-stojany-zrkadla");
+const standsBlock = standsCategory.blocks[0];
+if (standsBlock.type === "rental") {
+  welcomeCategory.blocks.push({
+    type: "rental",
+    category: {
+      ...standsBlock.category,
+      title: welcomeCategory.title,
+      text: "",
+      offers: standsBlock.category.offers.filter((offer) => offer.id === "stojace-tyce-s-balonmi"),
+    },
+  });
+  standsCategory.blocks = [{
+    type: "rental",
+    category: {
+      ...standsBlock.category,
+      offers: standsBlock.category.offers.filter((offer) => offer.id !== "stojace-tyce-s-balonmi"),
+    },
+  }];
+}
+
+const INVENTORY_CATEGORIES: InventoryCategory[] = [
+  welcomeCategory,
+  standsCategory,
   fromRental("prenajom-vazy-svietniky"),
   fromRental("prenajom-kvetinova-vyzdoba"),
   fromServices(
