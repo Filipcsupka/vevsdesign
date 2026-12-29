@@ -146,7 +146,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
     offers: [
       {
         id: "stojan-vlna",
-        title: "Stojan vlna",
+        title: "Dvojitá maxi vlna",
         price: "170 €",
         unitPrice: 170,
         priceKind: "fixed",
@@ -157,9 +157,9 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       },
       {
         id: "stojan-oval-s-bocnymi-vlnami",
-        title: "Oválny stojan s bočnými vlnami",
-        price: "100 €",
-        unitPrice: 100,
+        title: "Vlna s bočnými vlnami",
+        price: "110 €",
+        unitPrice: 110,
         priceKind: "fixed",
         hideQuantityField: true,
         description: "Oválny stojan s vlnovým návlekom a bočnými vlnami s návlekmi.",
@@ -168,17 +168,17 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       },
       {
         id: "stojan-oval-s-vlnovym-navlekom",
-        title: "Oválny stojan s doplnkami",
-        price: "65 €",
-        unitPrice: 65,
+        title: "Ovál Vlna",
+        price: "50 €",
+        unitPrice: 50,
         priceKind: "fixed",
         hideQuantityField: true,
-        description: "Cena 65 € zahŕňa stojan s vlnovým návlekom, kvety aj mašle s perlami ako na fotografii. Čistý stojan s návlekom bez týchto doplnkov stojí 50 €.",
-        lead: "Cena 65 € zahŕňa stojan s vlnovým návlekom, kvety aj mašle s perlami ako na fotografii. Čistý stojan s návlekom bez týchto doplnkov stojí 50 €.",
+        description: "Cena 50 € zahŕňa čistý stojan s vlnovým návlekom. S kvetmi a mašľami s perlami ako na fotografii stojí 65 €.",
+        lead: "Cena 50 € zahŕňa čistý stojan s vlnovým návlekom. S kvetmi a mašľami s perlami ako na fotografii stojí 65 €.",
       },
       {
         id: "stojan-2x2m",
-        title: "Stojan 2 × 2 m",
+        title: "Fotostena 2x2m",
         price: "Od 70 €",
         unitPrice: 70,
         priceKind: "from",
@@ -189,10 +189,10 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
       },
       {
         id: "srdcovy-stojan",
-        title: "Srdcový stojan",
-        price: "Od 40 €",
-        unitPrice: 40,
-        priceKind: "from",
+        title: "Srdce",
+        price: "50 €",
+        unitPrice: 50,
+        priceKind: "fixed",
         hideQuantityField: true,
         description: "Čistý zlatý stojan, ktorý krásne vynikne na obrade alebo za hlavným stolom.",
         lead: "Cena je za čistý zlatý stojan, ktorý krásne vynikne na obrade alebo za hlavným stolom. Taktiež sa môže použiť ako fotostena. Možnosť pokrytia hebkými štólami pre luxusný efekt +20 € a pridania kvetov na rám podľa množstva kvetov od 10 €.",
@@ -389,7 +389,7 @@ export default function RentalItems({ category }: { category: RentalCategory }) 
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
   const [quantity, setQuantity] = useState(1);
-  const [ovalStandWithAccessories, setOvalStandWithAccessories] = useState(true);
+  const [ovalStandWithAccessories, setOvalStandWithAccessories] = useState(false);
 
   const activeRental = useMemo<ActiveRental | null>(() => {
     if (!openKey) return null;
@@ -405,11 +405,12 @@ export default function RentalItems({ category }: { category: RentalCategory }) 
     activeRental?.offer?.details ?? activeRental?.category.details ?? "";
   const isOvalStand = activeRental?.offer?.id === "stojan-oval-s-vlnovym-navlekom";
   const isPlainOvalStand = isOvalStand && !ovalStandWithAccessories;
-  const activeRentalTitle = isPlainOvalStand
-    ? "Oválny stojan bez doplnkov"
+  const isDecoratedOvalStand = isOvalStand && ovalStandWithAccessories;
+  const activeRentalTitle = isDecoratedOvalStand
+    ? "Ovál Vlna s doplnkami"
     : activeRental?.offer?.title ?? activeRental?.category.title ?? "";
-  const activePriceLabel = isPlainOvalStand ? "50 €" : activeRental?.offer?.price ?? activeRental?.category.price ?? "";
-  const activeUnitPrice = isPlainOvalStand ? 50 : activeRental?.offer?.unitPrice ?? null;
+  const activePriceLabel = isDecoratedOvalStand ? "65 €" : activeRental?.offer?.price ?? activeRental?.category.price ?? "";
+  const activeUnitPrice = isDecoratedOvalStand ? 65 : activeRental?.offer?.unitPrice ?? null;
   const activeRentalImages = activeRental
     && !activeRental.offer?.hideImage
     ? rentalDetailImages(
@@ -450,7 +451,7 @@ export default function RentalItems({ category }: { category: RentalCategory }) 
 
   function openDetail(category: RentalCategory, offer: RentalOffer, button: HTMLButtonElement) {
     lastTriggerRef.current = button;
-    setOvalStandWithAccessories(true);
+    setOvalStandWithAccessories(false);
     setOpenKey(`${category.id}:${offer.id}`);
   }
 
