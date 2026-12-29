@@ -130,8 +130,8 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
   fromServices(
     "inventar-vyzdoba-stola",
     "Výzdoba stola",
-    "Servítky a prstenec Diamond.",
-    ["servitky", "prstenec-diamond", "klubove-taniere"],
+    "Čísla stolov, servítky, prstenec Diamond, klubové strieborné taniere a svetielka.",
+    ["cisla-stolov", "servitky", "prstenec-diamond", "klubove-taniere", "svetielka"],
     undefined,
     "prstenec-diamond",
   ),
