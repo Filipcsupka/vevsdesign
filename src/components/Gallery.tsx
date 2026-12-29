@@ -94,17 +94,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska od 4 ks vyššie alebo aj 1 ks pri objednávke nad 100 € (+ príplatok PHM).",
       },
       {
-        id: "mala-ikebana",
-        title: "Malá ikebana",
-        price: "15 – 20 €",
-        unitPrice: 15,
-        priceKind: "from",
-        hideImage: true,
-        description: "Vhodné umiestniť napríklad ku uvítacej tabuli, na obrad pozdĺž uličky alebo pred hlavný stôl novomanželov.",
-        lead: "Vhodné umiestniť napríklad ku uvítacej tabuli, na obrad pozdĺž uličky alebo pred hlavný stôl novomanželov. Obsahuje kvety ako na fotke vo Vašich požadovaných farbách.",
-        details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále alebo na obrade v rámci Východného Slovenska od 6 ks vyššie alebo aj 1 ks pri objednávke nad 100 € (+ príplatok PHM).",
-      },
-      {
         id: "dlha-ikebana",
         title: "Dlhá ikebana",
         price: "60 €",
