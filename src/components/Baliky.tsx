@@ -19,7 +19,7 @@ const DETAILS: Record<PackageId, ModalDetail> = {
   s: {
     badge: "Základný",
     name: "Balík S",
-    price: "450 €",
+    price: "500 €",
     lead: "Balík S je navrhnutý tak, aby spolu jednotlivé prvky vytvorili harmonickú a štýlovú výzdobu bez toho, aby ste museli riešiť každý detail samostatne.",
     followUp: "Výzdoba stolov zahŕňa naozaj všetko, už si len vybrať typ menoviek a farbu Vášho dňa. Uvítacia tabuľa a zasadací poriadok sa dodávajú aj so stojanmi.",
     sections: [
@@ -42,7 +42,7 @@ const DETAILS: Record<PackageId, ModalDetail> = {
   m: {
     badge: "Najpredávanejší",
     name: "Balík M",
-    price: "600 €",
+    price: "650 €",
     lead: "Balík M vytvára prepracovanú výzdobu do posledného detailu. Od stolov a hlavného stola až po uvítacie prvky a tlačoviny. Všetko spolu vytvára elegantný a harmonický celok.",
     followUp: "Výzdoba stolov zahŕňa komplex tlačovín, aranžmánu kvetov a doplnkov na mieru. Výzdobu hlavného stola si vyberiete podľa Vašich požiadaviek. Stačí si už len vybrať typ menoviek a farbu Vášho dňa, ktorá sa bude odrážať naprieč celou výzdobou. Uvítací banner je látka, ktorú si hostia všimnú ako prvú. Zrkadlo je hitom, ktoré nesmie chýbať a výzdoba vchodu je niečo čo predstaví Vás a Vašu udalosť.",
     sections: [
@@ -67,7 +67,7 @@ const DETAILS: Record<PackageId, ModalDetail> = {
   l: {
     badge: "Premium",
     name: "Balík L",
-    price: "750 €",
+    price: "800 €",
     lead: "Balík L prináša všetko, čo udalosť môže mať. Vytvára krásne zákutia, ktoré si hostia zamilujú. Všetko bude dokonale zladené a zanechá príjemnú atmosféru, na ktorú sa nezabudne.",
     followUp: "Po kompletnom balíku M pridávame fotostenu podľa Vašich požiadaviek, ktoré si upresníme v mailovej alebo osobnej komunikácii. Doplnky k fotostene a dôležitá výzdoba priestoru pre krásny dojem bude obsahovať lampáše, kvety a sviečky.",
     sections: [

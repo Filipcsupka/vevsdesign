@@ -17,8 +17,8 @@ export const PACKAGES: PackageData[] = [
     summary: "Stoly, sviečky a uvítacie prvky v jemnom ladení.",
     badge: "Základný",
     name: "Balík S",
-    price: "450 €",
-    unitPrice: 450,
+    price: "500 €",
+    unitPrice: 500,
     items: [
       "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi)",
       "Sviečky a champagne svietniky pre každý stôl",
@@ -32,8 +32,8 @@ export const PACKAGES: PackageData[] = [
     summary: "Stoly aj hlavný stôl, banner, zrkadlo a tlačoviny.",
     badge: "Najpredávanejší",
     name: "Balík M",
-    price: "600 €",
-    unitPrice: 600,
+    price: "650 €",
+    unitPrice: 650,
     featured: true,
     items: [
       "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi)",
@@ -50,8 +50,8 @@ export const PACKAGES: PackageData[] = [
     summary: "Všetko z balíka M plus fotostena alebo srdcový stojan.",
     badge: "Premium",
     name: "Balík L",
-    price: "750 €",
-    unitPrice: 750,
+    price: "800 €",
+    unitPrice: 800,
     items: [
       "Kompletný balík M",
       "Fotostena 2x2m akákoľvek z nášho výberu alebo srdcový stojan",
