@@ -116,6 +116,36 @@ if (standsBlock.type === "rental") {
   }];
 }
 
+const spaceCategory = fromServices(
+  "inventar-vyzdoba-priestoru",
+  "Výzdoba priestoru",
+  "Strom odtlačkov, náramky, okuliare, cigar bar, lampáše, čapovacie stanice a detský kútik.",
+  ["strom-na-platne", "naramky", "okuliare", "cigar-bar"],
+  ["doplnky-pre-hosti", "prenajom-detsky-kutik"],
+);
+
+const otherCategory = fromRental("prenajom-ostatne");
+const otherBlock = otherCategory.blocks[0];
+const spaceRentalIds = new Set(["lampase", "capovacie-stanice", "detsky-kutik"]);
+if (otherBlock.type === "rental") {
+  spaceCategory.blocks.push({
+    type: "rental",
+    category: {
+      ...otherBlock.category,
+      title: spaceCategory.title,
+      text: "",
+      offers: otherBlock.category.offers.filter((offer) => spaceRentalIds.has(offer.id)),
+    },
+  });
+  otherCategory.blocks = [{
+    type: "rental",
+    category: {
+      ...otherBlock.category,
+      offers: otherBlock.category.offers.filter((offer) => !spaceRentalIds.has(offer.id)),
+    },
+  }];
+}
+
 const INVENTORY_CATEGORIES: InventoryCategory[] = [
   welcomeCategory,
   standsCategory,
@@ -135,20 +165,14 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
     undefined,
     "prstenec-diamond",
   ),
-  fromServices(
-    "inventar-vyzdoba-priestoru",
-    "Výzdoba priestoru",
-    "Strom odtlačkov, náramky, okuliare a cigar bar.",
-    ["strom-na-platne", "naramky", "okuliare", "cigar-bar"],
-    ["doplnky-pre-hosti"],
-  ),
+  spaceCategory,
   fromServices(
     "inventar-darceky-pre-hosti",
     "Darčeky pre hostí",
     "Mini medík domáci a mini fľaštičky.",
     ["domaci-med", "flasticky"],
   ),
-  fromRental("prenajom-ostatne", undefined, ["prenajom-detsky-kutik"]),
+  otherCategory,
 ];
 
 // Accent-insensitive, so both #doplnky-pre-hosti and #doplnky-pre-hostí work.
