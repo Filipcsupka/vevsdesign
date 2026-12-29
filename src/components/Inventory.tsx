@@ -124,8 +124,8 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
   fromServices(
     "inventar-tlacoviny",
     "Tlačoviny",
-    "Pozvánky, menovky, menu s menovkou, balík tlačovín, kniha hostí a box na obálky.",
-    ["pozvanky", "menovky", "menu-s-menovkou", "balik-tlacovin", "kniha-hosti", "box-na-obalky"],
+    "Pozvánky, menovky, menu, menu s menovkou / karta, balík tlačovín, kniha hostí, box na obálky a dekoratívne obálky.",
+    ["pozvanky", "menovky", "menu", "menu-s-menovkou", "balik-tlacovin", "kniha-hosti", "box-na-obalky", "dekorativne-obalky"],
   ),
   fromServices(
     "inventar-vyzdoba-stola",
