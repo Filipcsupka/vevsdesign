@@ -271,8 +271,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "1,80 €",
         unitPrice: 1.8,
         priceKind: "fixed",
-        description: "Jemne odrážajú svetlo sviečok a dodajú stolom mäkký romantický pôvab.",
-        lead: "Jemne odrážajú svetlo sviečok a dodajú stolom mäkký romantický pôvab.",
+        description: "Jemne odrážajú svetlo sviečok a dodajú stolom nežný romantický pôvab.",
+        lead: "Jemne odrážajú svetlo sviečok a dodajú stolom nežný romantický pôvab.",
       },
       {
         id: "dekoracna-vaza",
