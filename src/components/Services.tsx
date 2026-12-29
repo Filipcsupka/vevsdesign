@@ -31,6 +31,25 @@ export type ServiceItem = {
 
 export const CUSTOM_SERVICES: ServiceItem[] = [
   {
+    id: "nfc-srdce",
+    name: "NFC srdce",
+    price: "20 €",
+    unitPrice: 20,
+    priceKind: "fixed",
+    description: "3D tlačené srdce s vlastným nápisom, dátumom a NFC tagom, ktorý otvorí váš osobný odkaz.",
+    modalDescription: "Každé srdce vytlačíme na 3D tlačiarni s vaším vlastným nápisom, menami alebo dátumom a doladíme zdobením vo farbách podľa vašej predstavy. Zabudovaný NFC tag po priložení telefónu otvorí odkaz, ktorý si zvolíte.",
+    category: "Doplnky na mieru",
+  },
+  {
+    id: "zapich-do-torty",
+    name: "Zápich do torty",
+    price: "25 €",
+    unitPrice: 25,
+    priceKind: "fixed",
+    description: "Zápich do torty vytvorený 3D tlačou.",
+    category: "Doplnky na mieru",
+  },
+  {
     id: "uvitacie-tabule-a-zasadaci-poriadok",
     name: "Uvítacie prvky a zasadací poriadok",
     price: "Od 25 €",

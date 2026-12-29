@@ -48,7 +48,7 @@ export default function NfcHeart() {
             eyebrow="NFC srdce"
             title="Personalizované NFC srdce"
             description="3D tlačené srdce s vlastným nápisom, dátumom a NFC tagom, ktorý otvorí váš osobný odkaz."
-            meta="Cena individuálne"
+            meta="20 €"
             variant="pearl"
             image={nfcHeartImage()}
             featured
@@ -73,7 +73,7 @@ export default function NfcHeart() {
             <div className="rental-modal-badge">NFC srdce</div>
             <div className="rental-modal-head">
               <div className="rental-modal-name" id="nfc-heart-modal-name">Personalizované NFC srdce</div>
-              <div className="rental-modal-price">Cena individuálne</div>
+              <div className="rental-modal-price">20 €</div>
             </div>
             <div className="rental-modal-top">
               <div className="rental-modal-summary">
@@ -90,7 +90,7 @@ export default function NfcHeart() {
               <ModalImageGallery images={nfcHeartDetailImages()} label="NFC srdce" />
             </div>
             <div className="rental-modal-actions">
-              <span className="rental-modal-note">Pre cenu a možnosti personalizácie nám napíšte.</span>
+              <span className="rental-modal-note">Pre možnosti personalizácie nám napíšte.</span>
               <Link href="/kontakt/" className="btn-p" onClick={() => setOpen(false)}>Kontaktovať nás</Link>
             </div>
           </div>

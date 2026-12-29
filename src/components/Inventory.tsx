@@ -146,15 +146,6 @@ if (otherBlock.type === "rental") {
       offers: otherBlock.category.offers.filter((offer) => spaceRentalIds.has(offer.id)),
     },
   });
-  const remainingOtherRentals = {
-    ...otherBlock.category,
-    offers: otherBlock.category.offers.filter((offer) => !spaceRentalIds.has(offer.id) && offer.id !== "champagne-tower"),
-  };
-  otherCategory.blocks = [{
-    type: "rental",
-    category: remainingOtherRentals,
-  }];
-  otherCategory.coverSrc = rentalCategoryCover(remainingOtherRentals).src;
 }
 
 const INVENTORY_CATEGORIES: InventoryCategory[] = [
@@ -177,7 +168,12 @@ const INVENTORY_CATEGORIES: InventoryCategory[] = [
     "prstenec-diamond",
   ),
   spaceCategory,
-  otherCategory,
+  fromServices(
+    "inventar-3d-tlac",
+    "3D tlač",
+    "NFC srdce a zápich do torty.",
+    ["nfc-srdce", "zapich-do-torty"],
+  ),
 ];
 
 // Accent-insensitive, so both #doplnky-pre-hosti and #doplnky-pre-hostí work.

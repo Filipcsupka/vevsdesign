@@ -122,6 +122,7 @@ function rentalCategoryFolder(categoryId: string) {
 }
 
 function serviceImages(category: "Doplnky na mieru" | "Doplnky pre hostí", serviceId: string, label: string) {
+  if (serviceId === "nfc-srdce") return nfcHeartImages();
   const folder = serviceCategoryFolder(category);
   return numberedCollection(
     `/images/services/${folder}/${serviceId}`,
