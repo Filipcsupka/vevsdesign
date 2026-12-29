@@ -33,7 +33,7 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   {
     id: "uvitacie-tabule-a-zasadaci-poriadok",
     name: "Uvítacie prvky a zasadací poriadok",
-    price: "Od 20 €",
+    price: "Od 25 €",
     unitPrice: null,
     priceKind: "from",
     description: "Uvítací banner, tabuľa, zrkadlo a rôzne zasadacie poriadky, ktoré hostí privítajú a navedú k stolu.",
@@ -82,15 +82,15 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     {
       id: "zasadaci-poriadok-v-obraze",
       name: "Uvítací obraz / zasadací",
-      price: "20 €",
-      unitPrice: 20,
+      price: "25 €",
+      unitPrice: 25,
       priceKind: "fixed",
       hideQuantityField: true,
       description: "Zasadací poriadok v ráme s Vašimi menami a farebnosťou dňa.",
       modalDescription: "",
       modalDetails: [
-        "Na drevenom stojane: 20 €",
-        "Na bielom vysokom stojane: 20 €",
+        "Na drevenom stojane: 25 €",
+        "Na bielom vysokom stojane: 25 €",
       ],
       modalAbout: "Finálny dizajn Vám pošleme do 3 dní. Doba doručenia je 5 až 15 pracovných dní.",
       category: "Doplnky na mieru",
