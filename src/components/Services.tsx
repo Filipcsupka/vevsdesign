@@ -43,9 +43,9 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     variants: [
     {
       id: "uvitacia-tabula",
-      name: "Uvítacia tabuľa / zasadací na tabuli",
-      price: "30 €",
-      unitPrice: 30,
+      name: "Uvítacia tabuľa / zasadací",
+      price: "35 €",
+      unitPrice: 35,
       priceKind: "fixed",
       hideQuantityField: true,
       description: "Uvítacia tabuľa vytvorí krásny prvý dojem a hneď pri príchode naladí hostí na atmosféru svadby.",
