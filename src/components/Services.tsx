@@ -226,8 +226,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   {
     id: "cisla-stolov",
     name: "Čísla stolov",
-    price: "Od 10 €",
-    unitPrice: 10,
+    price: "Od 15 €",
+    unitPrice: 15,
     priceKind: "from",
     description: "Papierové, plastové alebo na kameni.",
     modalDescription: "",
