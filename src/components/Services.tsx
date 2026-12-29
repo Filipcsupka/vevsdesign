@@ -107,11 +107,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
       hideQuantityField: true,
       description: "Je umiestnený v ráme obrazu.",
       modalDescription: "Uvítací obraz alebo zasadací poriadok v ráme na výber biely, čierny, zlatý, strieborný rám. Rozmer 50x70cm.",
-      modalDetails: [
-        "Na drevenom stojane: 25 €",
-        "Na bielom vysokom stojane: 25 €",
-      ],
-      modalAbout: "Finálny dizajn Vám pošleme do 3 dní. Doba doručenia je 5 až 15 pracovných dní.",
+      modalDetails: [],
+      modalAbout: "",
       category: "Doplnky na mieru",
     },
     {
@@ -601,14 +598,16 @@ export default function ServiceItems({ items, eyebrow, afterSelect = "contact" }
               <ModalImageGallery images={activeServiceImages} label={activeService.name} />
             </div>
 
-            <div className="service-modal-body">
-              <div className="service-modal-section">
-                <h3>{activeService.modalSectionTitle ?? "Podrobnosti"}</h3>
-                <p>
-                  {activeService.modalAbout ?? "Tento doplnok vieme zladiť s vašou farebnosťou, štýlom aj celkovou atmosférou svadby, aby prirodzene zapadol do celého konceptu."}
-                </p>
+            {activeService.modalAbout !== "" ? (
+              <div className="service-modal-body">
+                <div className="service-modal-section">
+                  <h3>{activeService.modalSectionTitle ?? "Podrobnosti"}</h3>
+                  <p>
+                    {activeService.modalAbout ?? "Tento doplnok vieme zladiť s vašou farebnosťou, štýlom aj celkovou atmosférou svadby, aby prirodzene zapadol do celého konceptu."}
+                  </p>
+                </div>
               </div>
-            </div>
+            ) : null}
 
             <div className="service-modal-actions">
               <div className="modal-selection-tools">
