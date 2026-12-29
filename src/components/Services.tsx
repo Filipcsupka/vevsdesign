@@ -131,7 +131,7 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
       unitPrice: 45,
       priceKind: "fixed",
       hideQuantityField: true,
-      description: "Zasadací poriadok zavesený na bielom ráme s jemnou látkou.",
+      description: "Výrazný a stále elegantný prvok.",
       modalDescription: "Výrazný a stále elegantný prvok. Neobsahuje behúňe. Výzdoba podľa želania za príplatok.",
       modalDetails: [],
       modalAbout: "",
