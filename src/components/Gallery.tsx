@@ -202,7 +202,8 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         priceKind: "fixed",
         hideQuantityField: true,
         hideImage: true,
-        description: "Fotostena s vlastným bannerom.",
+        description: "Banner podľa želania.",
+        lead: "Banner v akejkoľvek farbe s Vašim motívom.",
       },
       {
         id: "fotostena-na-eventy",
