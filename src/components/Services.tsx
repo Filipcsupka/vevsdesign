@@ -371,7 +371,10 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
     price: "10 €",
     unitPrice: 10,
     priceKind: "fixed",
-    description: "Svetielka.",
+    description: "",
+    modalDescription: "",
+    modalDetails: [],
+    modalAbout: "",
     category: "Doplnky na mieru",
   },
 ];
