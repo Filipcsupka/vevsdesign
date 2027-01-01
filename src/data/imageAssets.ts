@@ -3,7 +3,7 @@ export type ImageAsset = {
   alt: string;
 };
 
-const IMAGE_VERSION = "gallery-refresh-02";
+const IMAGE_VERSION = "gallery-refresh-03";
 export const FALLBACK_IMAGE = "/images/gallery/placeholder.png";
 
 export const GALLERY_IMAGES: ImageAsset[] = [
@@ -89,7 +89,7 @@ const SERVICE_IMAGE_COUNTS: Record<string, number> = {
 
 const RENTAL_IMAGE_COUNTS: Record<string, number> = {
   "kvetinova-vyzdoba:ikebana-na-stoly": 2,
-  "kvetinova-vyzdoba:ikebana-na-stoly-s-vazami-okolo": 5,
+  "kvetinova-vyzdoba:ikebana-na-stoly-s-vazami-okolo": 3,
   "kvetinova-vyzdoba:ikebana-s": 3,
   "kvetinova-vyzdoba:ikebana-m": 2,
   "kvetinova-vyzdoba:dlha-ikebana": 1,
