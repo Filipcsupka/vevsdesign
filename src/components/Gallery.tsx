@@ -259,7 +259,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "2 €",
         unitPrice: 2,
         priceKind: "fixed",
-        hideImage: true,
         description: "Minimalistický zo skla.",
         lead: "Neobsahuje sviečku, cena za sviečku 0,70 €/ks.",
       },

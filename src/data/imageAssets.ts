@@ -105,6 +105,7 @@ const RENTAL_IMAGE_COUNTS: Record<string, number> = {
   "ostatne:drevene-boxy": 2,
   "ostatne:lampase": 3,
   "vazy-svietniky:vysoke-svietniky": 1,
+  "vazy-svietniky:presklenny-svietnik": 2,
   "vazy-svietniky:champagne-svietniky": 1,
   "vazy-svietniky:vysoke-vazy": 1,
   "vazy-svietniky:uzke-vazy": 1,
