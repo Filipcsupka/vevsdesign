@@ -254,8 +254,8 @@ export const CUSTOM_SERVICES: ServiceItem[] = [
   {
     id: "kniha-hosti",
     name: "Kniha hostí",
-    price: "15 €",
-    unitPrice: 15,
+    price: "20 €",
+    unitPrice: 20,
     priceKind: "fixed",
     hideQuantityField: true,
     description: "Kniha hostí vytvorí krásny priestor na odkazy, priania a spomienky od vašich blízkych.",
