@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type CSSProperties } from "react";
 import CategoryBanner from "@/components/CategoryBanner";
+import { serviceDetailImages } from "@/data/imageAssets";
 import RentalItems, { FOLDED_CATEGORIES, rentalCategoryCover, type RentalCategory } from "@/components/Gallery";
 import ServiceItems, {
   CUSTOM_SERVICES,
@@ -94,6 +95,8 @@ const welcomeCategory = fromServices(
   ["doplnky-na-mieru"],
   "uvitacia-latka",
 );
+
+welcomeCategory.coverSrc = serviceDetailImages("Doplnky na mieru", "uvitacia-latka", "Uvítací banner")[3].src;
 
 const standsCategory = fromRental("prenajom-stojany-zrkadla");
 const standsBlock = standsCategory.blocks[0];
