@@ -201,7 +201,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 90,
         priceKind: "fixed",
         hideQuantityField: true,
-        hideImage: true,
         description: "Banner podľa želania.",
         lead: "Banner v akejkoľvek farbe s Vašim motívom.",
       },
