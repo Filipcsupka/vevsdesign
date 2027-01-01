@@ -53,7 +53,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "Od 20 €",
         unitPrice: 20,
         priceKind: "from",
-        description: "Ikebana S.",
+        description: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
         id: "ikebana-m",
@@ -62,7 +62,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 35,
         priceKind: "from",
         hideImage: true,
-        description: "Ikebana M.",
+        description: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
         id: "ikebana-l",
@@ -71,7 +71,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 60,
         priceKind: "from",
         hideImage: true,
-        description: "Ikebana L.",
+        description: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
         id: "ikebana-na-stoly",
