@@ -21,16 +21,16 @@ const DETAILS: Record<PackageId, ModalDetail> = {
     name: "Balík S",
     price: "500 €",
     lead: "Balík S je navrhnutý tak, aby spolu jednotlivé prvky vytvorili harmonickú a štýlovú výzdobu bez toho, aby ste museli riešiť každý detail samostatne.",
-    followUp: "Výzdoba stolov zahŕňa naozaj všetko, už si len vybrať typ menoviek a farbu Vášho dňa. Uvítacia tabuľa a zasadací poriadok sa dodávajú aj so stojanmi.",
+    followUp: "Menovky a servítky pripravíme vo Vašej farbe.",
     sections: [
       {
         title: "Čo balík zahŕňa",
         content: [
-          "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi).",
-          "Sviečky a champagne svietniky pre každý stôl.",
-          "Menovky a servítky s vašimi iniciálkami.",
-          "Uvítacia tabuľa alebo 50x40cm uvítacie zrkadlo.",
-          "Zasadací poriadok A3 za sklom.",
+          "Výzdoba stolov - viacero váz so živými kvetmi",
+          "Sviečky a champagne svietniky pre každý stôl",
+          "Menovky a servítky vo Vašej farbe",
+          "Uvítací v obraze",
+          "Zasadací v obraze",
         ],
       },
       {

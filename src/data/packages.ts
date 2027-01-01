@@ -20,11 +20,11 @@ export const PACKAGES: PackageData[] = [
     price: "500 €",
     unitPrice: 500,
     items: [
-      "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi)",
+      "Výzdoba stolov - viacero váz so živými kvetmi",
       "Sviečky a champagne svietniky pre každý stôl",
-      "Menovky a servítky s vašimi iniciálkami",
-      "Uvítacia tabuľa alebo 50x40cm uvítacie zrkadlo",
-      "Zasadací poriadok A3 za sklom",
+      "Menovky a servítky vo Vašej farbe",
+      "Uvítací v obraze",
+      "Zasadací v obraze",
     ],
   },
   {
