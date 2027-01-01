@@ -82,7 +82,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 40,
         priceKind: "from",
         description: "Cena zavisi od druhu kvetov.",
-        lead: "Obsahuje všetky kvety ako na fotke vo Vašich požadovaných farbách. Vysoká váza v strede so živou ružou. Dva poháre s plávajúcimi sviečkami.",
+        lead: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
         details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska od 4 ks vyššie alebo aj 1 ks pri objednávke nad 100 € (+ príplatok PHM).",
       },
       {
@@ -92,7 +92,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 50,
         priceKind: "from",
         description: "Cena zavisi od druhu kvetov.",
-        lead: "Obsahuje všetky kvety ako na fotke vo Vašich požadovaných farbách. Vysoká váza v strede so živou ružou. Dva poháre s plávajúcimi sviečkami. Šesť až osem váz naokolo s umelými kvetmi. Možnosť živých kvetov vo vázach naokolo, napríklad po jednej ruži alebo iných kvetov podľa požiadavky v cene 50 - 70 €.",
+        lead: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
         details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska od 4 ks vyššie alebo aj 1 ks pri objednávke nad 100 € (+ príplatok PHM).",
       },
       {
@@ -102,7 +102,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 40,
         priceKind: "from",
         description: "Cena zavisi od druhu kvetov.",
-        lead: "Ikebana s úzkymi svietnikmi.",
+        lead: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
         id: "padava-ikebana",
@@ -111,7 +111,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         priceKind: "from",
         title: "Padavá ikebana",
         description: "Cena zavisi od druhu kvetov.",
-        lead: "Nádherný doplnok pre zvýraznenie novomanželského stola alebo pri výzdobe fotosteny či konca dlhého stola. Cena závisí od hojnosti ikebany. Kvety podľa želania.",
+        lead: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
         id: "dlha-ikebana",
@@ -120,7 +120,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 60,
         priceKind: "from",
         description: "Cena zavisi od druhu kvetov.",
-        lead: "Vhodné na hlavný stôl novomanželov. Obsahuje kvety ako na fotke vo Vašich požadovaných farbách, úzke svietniky a sviečky.",
+        lead: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
         details: "Možnosť osobného odberu alebo dopravy s našim aranžmánom v sále v rámci Východného Slovenska pri objednávke nad 100 € (+ príplatok PHM).",
       },
     ],
