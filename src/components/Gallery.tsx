@@ -287,7 +287,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "6 €",
         unitPrice: 6,
         priceKind: "fixed",
-        hideImage: true,
         description: "Elegantná váza so strapcami na kvety.",
         lead: "Váza so strapcami vhodná na ikebany a kvetinovú výzdobu stolov. Farby aj podľa želania alebo hlavné: zlatá, čierna, strieborná, biela.",
       },
