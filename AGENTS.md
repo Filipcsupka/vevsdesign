@@ -77,7 +77,7 @@ Ak sa robi vizualna uprava, preferuj menit existujuce komponenty a `src/app/glob
 - Web obsahuje baliky, doplnkove sluzby, galeriu a kontakt.
 - Ceny svadobnych balikov su: Balik S `450 €`, Balik M `600 €`, Balik L `750 €`.
 - Balík S obsahuje výzdobu stolov viacerými vázami so živými kvetmi, sviečky a champagne svietniky pre každý stôl, menovky a servítky vo farbe zákazníka, uvítací v obraze a zasadací v obraze.
-- Balik M obsahuje Balik S, menovky a servitky, uvitaci banner so zlatym stojanom, personalizovanu knihu hosti, box na obalky a kompletny balik tlacovin.
+- Balík M obsahuje výzdobu stolov viacerými vázami so živými kvetmi, sviečky a champagne svietniky pre každý stôl, menovky a servítky s iniciálkami zákazníka, výzdobu hlavného stola s dlhou ikebanou a úzkymi svietnikmi so sviečkami, uvítací banner s vlastným textom, zrkadlo s vlastným textom a balík tlačovín.
 - Balík L obsahuje Balík M, fotostenu 2 × 2 m alebo srdcový stojan, personalizované tabuľky do fotokútika a výzdobu priestoru malými ikebanami alebo podľa požiadaviek.
 - Pod balíkmi S, M a L je samostatný „Individuálny balík“ pre nevesty, ktoré si chcú vyskladať ponuku na mieru aj z položiek mimo webu.
 - Doplnky na mieru obsahuju aj personalizovane naramky za `0,60 €/ks`.

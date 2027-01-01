@@ -44,18 +44,18 @@ const DETAILS: Record<PackageId, ModalDetail> = {
     name: "Balík M",
     price: "650 €",
     lead: "Balík M vytvára prepracovanú výzdobu do posledného detailu. Od stolov a hlavného stola až po uvítacie prvky a tlačoviny. Všetko spolu vytvára elegantný a harmonický celok.",
-    followUp: "Výzdoba stolov zahŕňa komplex tlačovín, aranžmánu kvetov a doplnkov na mieru. Výzdobu hlavného stola si vyberiete podľa Vašich požiadaviek. Stačí si už len vybrať typ menoviek a farbu Vášho dňa, ktorá sa bude odrážať naprieč celou výzdobou. Uvítací banner je látka, ktorú si hostia všimnú ako prvú. Zrkadlo je hitom, ktoré nesmie chýbať a výzdoba vchodu je niečo čo predstaví Vás a Vašu udalosť.",
+    followUp: "Výzdoba stolov zahŕňa komplex tlačovín, aranžmánu kvetov a doplnkov na mieru. Výzdobu hlavného stola si vyberiete podľa Vašich požiadaviek. Stačí si už len vybrať typ menoviek a farbu Vášho dňa, ktorá sa bude odrážať naprieč celou výzdobou. Uvítací banner je látka, ktorú si hostia všimnú ako prvú. Zrkadlo doplníme Vašim textom.",
     sections: [
       {
         title: "Čo balík zahŕňa",
         content: [
-          "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi).",
-          "Sviečky a champagne svietniky pre každý stôl.",
-          "Menovky a servítky s vašimi iniciálkami.",
-          "Výzdoba hlavného stola (zahŕňajúca dlhú ikebanu a úzke svietniky so sviečkami).",
-          "Uvítací banner s Vašim textom.",
-          "Zrkadlo s Vašim textom.",
-          "Balík tlačovín a 2x ikebana na stojanoch pri vchode.",
+          "Výzdoba stolov - viacero váz so živými kvetmi",
+          "Sviečky a champagne svietniky pre každý stôl",
+          "Menovky a servítky s Vašimi iniciálkami",
+          "Výzdoba hlavného stola (zahŕňajúca dlhú ikebanu a úzke svietniky so sviečkami)",
+          "Uvítací banner s Vašim textom",
+          "Zrkadlo s Vašim textom",
+          "Balík tlačovín",
         ],
       },
       {

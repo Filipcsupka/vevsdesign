@@ -36,13 +36,13 @@ export const PACKAGES: PackageData[] = [
     unitPrice: 650,
     featured: true,
     items: [
-      "Výzdoba stolov (stredové ikebany alebo viacero váz so živými kvetmi)",
+      "Výzdoba stolov - viacero váz so živými kvetmi",
       "Sviečky a champagne svietniky pre každý stôl",
-      "Menovky a servítky s vašimi iniciálkami",
+      "Menovky a servítky s Vašimi iniciálkami",
       "Výzdoba hlavného stola (zahŕňajúca dlhú ikebanu a úzke svietniky so sviečkami)",
       "Uvítací banner s Vašim textom",
       "Zrkadlo s Vašim textom",
-      "Balík tlačovín a 2x ikebana na stojanoch pri vchode",
+      "Balík tlačovín",
     ],
   },
   {
