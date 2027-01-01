@@ -94,7 +94,7 @@ const RENTAL_IMAGE_COUNTS: Record<string, number> = {
   "kvetinova-vyzdoba:ikebana-m": 2,
   "kvetinova-vyzdoba:ikebana-s-uzkymi-svietnikmi": 1,
   "kvetinova-vyzdoba:dlha-ikebana": 1,
-  "kvetinova-vyzdoba:padava-ikebana": 1,
+  "kvetinova-vyzdoba:padava-ikebana": 2,
   "stojany-zrkadla:stojan-vlna": 1,
   "stojany-zrkadla:stojan-oval-s-bocnymi-vlnami": 1,
   "stojany-zrkadla:stojan-oval-s-vlnovym-navlekom": 3,
