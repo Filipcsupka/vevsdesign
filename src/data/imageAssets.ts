@@ -3,7 +3,7 @@ export type ImageAsset = {
   alt: string;
 };
 
-const IMAGE_VERSION = "gallery-refresh-11";
+const IMAGE_VERSION = "gallery-refresh-12";
 export const FALLBACK_IMAGE = "/images/gallery/placeholder.png";
 
 export const GALLERY_IMAGES: ImageAsset[] = [
@@ -65,7 +65,7 @@ const SERVICE_IMAGE_COUNTS: Record<string, number> = {
   "doplnky-na-mieru:menu": 2,
   "doplnky-na-mieru:menu-s-menovkou": 3,
   "doplnky-na-mieru:balik-tlacovin": 10,
-  "doplnky-na-mieru:servitky": 2,
+  "doplnky-na-mieru:servitky": 3,
   "doplnky-na-mieru:kniha-hosti": 1,
   "doplnky-na-mieru:box-na-obalky": 2,
   "doplnky-na-mieru:dekorativne-obalky": 1,
