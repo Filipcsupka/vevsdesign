@@ -89,7 +89,7 @@ const SERVICE_IMAGE_COUNTS: Record<string, number> = {
 
 const RENTAL_IMAGE_COUNTS: Record<string, number> = {
   "kvetinova-vyzdoba:ikebana-na-stoly": 2,
-  "kvetinova-vyzdoba:ikebana-na-stoly-s-vazami-okolo": 2,
+  "kvetinova-vyzdoba:ikebana-na-stoly-s-vazami-okolo": 5,
   "kvetinova-vyzdoba:ikebana-s": 3,
   "kvetinova-vyzdoba:ikebana-m": 2,
   "kvetinova-vyzdoba:dlha-ikebana": 1,
