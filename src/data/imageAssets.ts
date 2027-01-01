@@ -62,6 +62,7 @@ const PACKAGE_IMAGE_COUNTS: Record<string, number> = {
 const SERVICE_IMAGE_COUNTS: Record<string, number> = {
   "doplnky-na-mieru:pozvanky": 2,
   "doplnky-na-mieru:menovky": 7,
+  "doplnky-na-mieru:menu": 2,
   "doplnky-na-mieru:menu-s-menovkou": 2,
   "doplnky-na-mieru:balik-tlacovin": 10,
   "doplnky-na-mieru:servitky": 2,
