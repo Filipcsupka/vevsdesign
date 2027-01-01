@@ -96,7 +96,7 @@ const RENTAL_IMAGE_COUNTS: Record<string, number> = {
   "stojany-zrkadla:stojan-vlna": 1,
   "stojany-zrkadla:stojan-oval-s-bocnymi-vlnami": 1,
   "stojany-zrkadla:stojan-oval-s-vlnovym-navlekom": 3,
-  "stojany-zrkadla:stojan-2x2m": 1,
+  "stojany-zrkadla:stojan-2x2m": 3,
   "stojany-zrkadla:srdcovy-stojan": 4,
   "stojany-zrkadla:stojace-tyce-s-balonmi": 1,
   "ostatne:capovacie-stanice": 4,
