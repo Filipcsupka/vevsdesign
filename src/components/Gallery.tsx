@@ -211,7 +211,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         unitPrice: 80,
         priceKind: "fixed",
         hideQuantityField: true,
-        hideImage: true,
         description: "Fotostena na oslavy a firemné akcie.",
         lead: "Fotostenu pripravíme podľa témy a farieb vášho eventu, môže vyzerať akokoľvek.",
       },
