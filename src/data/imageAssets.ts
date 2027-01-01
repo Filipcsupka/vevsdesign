@@ -67,6 +67,7 @@ const SERVICE_IMAGE_COUNTS: Record<string, number> = {
   "doplnky-na-mieru:balik-tlacovin": 10,
   "doplnky-na-mieru:cisla-stolov": 5,
   "doplnky-na-mieru:servitky": 3,
+  "doplnky-na-mieru:svetielka": 3,
   "doplnky-na-mieru:kniha-hosti": 1,
   "doplnky-na-mieru:box-na-obalky": 2,
   "doplnky-na-mieru:dekorativne-obalky": 1,
