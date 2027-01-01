@@ -191,7 +191,7 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         priceKind: "from",
         hideQuantityField: true,
         description: "Romantický stojan vhodný ako fotostena alebo na obrad.",
-        lead: "Romantický stojan vhodný ako fotostena alebo na obrad. Cena závisí od počtu závesov potrebných na vytvorenie Vašej predstavy. Na fotografii sú dva závesy navyše pre luxusný efekt (príplatok za jeden záves je 10 €).",
+        lead: "Romantický stojan vhodný ako fotostena alebo na obrad. Vieme aj pridat ďalšie závesy pre vytvorenie luxusnejšieho efektu (10e/jeden záves naviac)",
         details: "Počet závesov a výsledný vzhľad prispôsobíme priestoru a štýlu vašej svadby.",
       },
       {
