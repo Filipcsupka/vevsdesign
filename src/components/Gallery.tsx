@@ -98,7 +98,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "Od 40 €",
         unitPrice: 40,
         priceKind: "from",
-        hideImage: true,
         description: "Ikebana s úzkymi svietnikmi.",
       },
       {
