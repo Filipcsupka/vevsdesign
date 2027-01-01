@@ -61,7 +61,6 @@ const RENTAL_CATEGORIES: RentalCategory[] = [
         price: "Od 35 €",
         unitPrice: 35,
         priceKind: "from",
-        hideImage: true,
         description: "Cena zavisi od druhu kvetov. Od živych, umelých alebo ich kombinácie.",
       },
       {
